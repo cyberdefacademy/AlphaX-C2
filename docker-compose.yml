@@ -1,0 +1,12 @@
+services:
+  alphax:
+    build: .
+    container_name: alphax-c2
+    ports:
+      - "8443:8443"              # beacon plane (mTLS)
+      - "127.0.0.1:8444:8444"    # operator UI — loopback only
+    volumes:
+      - ./storage:/srv/alphax/storage
+      - ./logs:/srv/alphax/logs
+      - ./certs:/srv/alphax/certs
+    restart: unless-stopped

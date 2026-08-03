@@ -1,0 +1,12 @@
+{
+  "server": "https://127.0.0.1:8443",
+  "ca_cert": "certs/ca.pem",
+  "client_cert": "certs/clients/CLIENT_CN.pem",
+  "client_key": "certs/clients/CLIENT_CN.key",
+  "seed": "REPLACE_WITH_SERVER_SEED",
+  "salt_b64": "YWxwaGF4LXNhbHQtdjE=",
+  "beacon_ms": 5000,
+  "jitter": 0.5,
+  "implant_id": null,
+  "log_file": "logs/implant.log"
+}

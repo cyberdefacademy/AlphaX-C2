@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets and live state - NEVER commit
+certs/
+storage/
+logs/
+config/server.json
+config/implant.json
+
+# OS
+.DS_Store

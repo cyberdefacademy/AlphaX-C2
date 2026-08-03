@@ -1,0 +1,10 @@
+# AlphaX C2 — Python dependencies (server + Python implant)
+aiohttp>=3.9
+PyJWT>=2.8
+cryptography>=42
+fastapi>=0.110
+uvicorn>=0.29
+
+# Optional: screenshot support in the Python implant (Windows/ImageGrab).
+# On Linux the implant falls back to imagemagick (`import`) or `scrot`.
+# Pillow>=10.0

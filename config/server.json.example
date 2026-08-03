@@ -1,0 +1,22 @@
+{
+  "host": "0.0.0.0",
+  "port": 8443,
+  "data_dir": "storage",
+  "log_dir": "logs",
+  "certs_dir": "certs",
+  "beacon_default_ms": 5000,
+  "jwt_ttl_s": 120,
+  "task_timeout_s": 300,
+  "socks_listen": "127.0.0.1:1080",
+  "log_level": "INFO",
+  "scrub_logs": true,
+  "ai_enabled": true,
+  "ai_poll_s": 2.0,
+  "llm_url": null,
+  "llm_model": "phi-3-mini",
+  "max_exfil_mb": 100,
+  "chunk_size": 524288,
+  "seed": null,
+  "siem_url": null,
+  "siem_syslog": null
+}
