@@ -48,6 +48,13 @@ wait_task() {
 
 echo "== AlphaX C2 smoke test =="
 
+# 0. Prepare runtime directories and the implant config. These paths are
+#    git-ignored (logs/, config/implant.json), so a fresh clone has neither.
+mkdir -p logs storage/exfil certs/clients
+if [ ! -f config/implant.json ]; then
+  cp config/implant.json.example config/implant.json
+fi
+
 # 1. PKI + seed
 echo "[1] generating PKI + seed"
 "$PY" server/main.py --gen-certs --config config/server.json >/dev/null 2>&1

@@ -14,6 +14,18 @@ and lateral pathing.
 
 ---
 
+## Screenshots
+
+| | | |
+|---|---|---|
+| ![Operator Web UI](docs/screenshots/01-operator-dashboard.png) | ![Task execution](docs/screenshots/verification/02-task-exec.png) | ![AI support](docs/screenshots/verification/03-ai-support.png) |
+| Operator Web UI with a live implant | `cmd_exec` issued — `rc: 0`, stdout captured | AI decision support |
+
+*Full install → run → troubleshoot walkthrough in the
+[verification report](docs/VERIFICATION.md).*
+
+---
+
 ## Architecture
 
 ```
@@ -196,6 +208,10 @@ operator and AI agent for legitimate engagement decisions.
 venv/bin/python -m compileall server ai_agent webui tools implants/py
 bash tests/smoke_test.sh     # full local loop: PKI → beacon → cmd → exfil → AI → SOCKS
 ```
+
+Verification report (clean-clone install, live loopback beacon + `cmd_exec`,
+screenshots, smoke-test fix, troubleshooting, update):
+[docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 ## Data export
 
